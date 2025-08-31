@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Asmit12357/leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Asmit12357/leetcode/tree/master/0014-longest-common-prefix) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
 ## Math
@@ -21,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Asmit12357/leetcode/tree/master/0014-longest-common-prefix) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Asmit12357/leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
