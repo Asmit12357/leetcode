@@ -6,9 +6,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Asmit12357/leetcode/tree/master/0014-longest-common-prefix) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
 ## Math
 |  |
 | ------- |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Asmit12357/leetcode/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Asmit12357/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
