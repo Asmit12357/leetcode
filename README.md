@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Asmit12357/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Asmit12357/leetcode/tree/master/0013-roman-to-integer) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
+| [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Asmit12357/leetcode/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Asmit12357/leetcode/tree/master/2608-count-the-digits-that-divide-a-number) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
 | [3830-find-closest-person](https://github.com/Asmit12357/leetcode/tree/master/3830-find-closest-person) |
