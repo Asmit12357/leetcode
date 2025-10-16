@@ -9,8 +9,6 @@ public:
                 if(nums[i]==nums[j]) cnt++;
             }if(cnt>n/2)return nums[i];
             cnt=0;
-        }
-        
-        return 0;
+        }return 0;
     }
 };
