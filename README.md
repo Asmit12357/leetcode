@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Asmit12357/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Asmit12357/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Asmit12357/leetcode/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0070-climbing-stairs) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Asmit12357/leetcode/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Asmit12357/leetcode/tree/master/2608-count-the-digits-that-divide-a-number) |
@@ -82,5 +83,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Asmit12357/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
