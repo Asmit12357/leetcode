@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Asmit12357/leetcode/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2876-number-of-employees-who-met-the-target](https://github.com/Asmit12357/leetcode/tree/master/2876-number-of-employees-who-met-the-target) |
+| [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Asmit12357/leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
 | [3612-adjacent-increasing-subarrays-detection-i](https://github.com/Asmit12357/leetcode/tree/master/3612-adjacent-increasing-subarrays-detection-i) |
 ## Math
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Asmit12357/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Asmit12357/leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
+| [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Asmit12357/leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Asmit12357/leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Stack
 |  |
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
+## Linked List
+|  |
+| ------- |
+| [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Asmit12357/leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 <!---LeetCode Topics End-->
