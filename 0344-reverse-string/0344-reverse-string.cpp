@@ -1,11 +1,12 @@
 class Solution {
 public:
     void reverseString(vector<char>& s) {
-        int i=0,j=s.size()-1;
-        while(i<j){
-               swap(s[i],s[j]);
-               i++;
-               j--;}
+        rev(s,0,s.size()-1);
     
+    }
+    void rev(vector<char>& s,int i,int j){
+        if(i>=j) return;
+        swap(s[i],s[j]);
+        rev(s,i+1,j-1);
     }
 };
