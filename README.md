@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Asmit12357/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Asmit12357/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Asmit12357/leetcode/tree/master/0217-contains-duplicate) |
 | [0560-subarray-sum-equals-k](https://github.com/Asmit12357/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Asmit12357/leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Asmit12357/leetcode/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Asmit12357/leetcode/tree/master/0217-contains-duplicate) |
 | [0560-subarray-sum-equals-k](https://github.com/Asmit12357/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Asmit12357/leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Asmit12357/leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Asmit12357/leetcode/tree/master/0217-contains-duplicate) |
 ## Dynamic Programming
 |  |
 | ------- |
