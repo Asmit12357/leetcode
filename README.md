@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Asmit12357/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Asmit12357/leetcode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Asmit12357/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Asmit12357/leetcode/tree/master/0344-reverse-string) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Asmit12357/leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Asmit12357/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Asmit12357/leetcode/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Asmit12357/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Asmit12357/leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2525-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Asmit12357/leetcode/tree/master/2525-count-number-of-distinct-integers-after-reverse-operations) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Asmit12357/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Asmit12357/leetcode/tree/master/0242-valid-anagram) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Asmit12357/leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
 ## Dynamic Programming
 |  |
