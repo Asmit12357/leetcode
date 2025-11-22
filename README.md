@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Asmit12357/leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2525-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Asmit12357/leetcode/tree/master/2525-count-number-of-distinct-integers-after-reverse-operations) |
 | [2876-number-of-employees-who-met-the-target](https://github.com/Asmit12357/leetcode/tree/master/2876-number-of-employees-who-met-the-target) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Asmit12357/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Asmit12357/leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
 | [3612-adjacent-increasing-subarrays-detection-i](https://github.com/Asmit12357/leetcode/tree/master/3612-adjacent-increasing-subarrays-detection-i) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2525-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Asmit12357/leetcode/tree/master/2525-count-number-of-distinct-integers-after-reverse-operations) |
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Asmit12357/leetcode/tree/master/2608-count-the-digits-that-divide-a-number) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Asmit12357/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3462-vowels-game-in-a-string](https://github.com/Asmit12357/leetcode/tree/master/3462-vowels-game-in-a-string) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/Asmit12357/leetcode/tree/master/3515-find-if-digit-game-can-be-won) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Asmit12357/leetcode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
