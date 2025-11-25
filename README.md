@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Asmit12357/leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Asmit12357/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Asmit12357/leetcode/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Asmit12357/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Asmit12357/leetcode/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Asmit12357/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Asmit12357/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/Asmit12357/leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2525-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Asmit12357/leetcode/tree/master/2525-count-number-of-distinct-integers-after-reverse-operations) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Asmit12357/leetcode/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
