@@ -1,22 +1,15 @@
 class Solution {
 public:
-      vector<vector<int>> ans;
-    vector<vector<int>> subsets(vector<int>& nums) {
-       int n=nums.size();
-        vector<int>d;
-        ptf(0,d,nums,n);
-
-       return ans;
-    }
-    void ptf(int ind,vector<int>&d,vector<int>&nums,int n)
-    {
-        if (ind >= n) {
-            ans.push_back(d);  
-            return;           
-        }
-        d.push_back(nums[ind]);
-        ptf(ind+1,d,nums,n);
-        d.pop_back();
-        ptf(ind+1,d,nums,n);
+    vector<vector<int>> subsets(vector<int>& nums) {int n=nums.size();
+        int total=1<<n;
+        vector<vector<int>> ans;
+        for(int i=0;i<total;i++)
+        {    vector<int> list;
+            for(int j=0;j<n;j++)
+            {
+                if((i&(1<<j))!=0) list.push_back(nums[j]);
+            }
+            ans.push_back(list);
+        }return ans;
     }
 };
