@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Asmit12357/leetcode/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3024-type-of-triangle](https://github.com/Asmit12357/leetcode/tree/master/3024-type-of-triangle) |
 | [3028-ant-on-the-boundary](https://github.com/Asmit12357/leetcode/tree/master/3028-ant-on-the-boundary) |
+| [3033-modify-the-matrix](https://github.com/Asmit12357/leetcode/tree/master/3033-modify-the-matrix) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Asmit12357/leetcode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Asmit12357/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Asmit12357/leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Asmit12357/leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
+| [3033-modify-the-matrix](https://github.com/Asmit12357/leetcode/tree/master/3033-modify-the-matrix) |
 ## Linked List
 |  |
 | ------- |
