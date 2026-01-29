@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Asmit12357/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Asmit12357/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Asmit12357/leetcode/tree/master/0344-reverse-string) |
+| [1021-remove-outermost-parentheses](https://github.com/Asmit12357/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Asmit12357/leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [3110-score-of-a-string](https://github.com/Asmit12357/leetcode/tree/master/3110-score-of-a-string) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/Asmit12357/leetcode/tree/master/1021-remove-outermost-parentheses) |
 ## Two Pointers
 |  |
 | ------- |
