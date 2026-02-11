@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Asmit12357/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/Asmit12357/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/Asmit12357/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/Asmit12357/leetcode/tree/master/0605-can-place-flowers) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Asmit12357/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Asmit12357/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/Asmit12357/leetcode/tree/master/0605-can-place-flowers) |
 | [1903-largest-odd-number-in-string](https://github.com/Asmit12357/leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Heap (Priority Queue)
 |  |
