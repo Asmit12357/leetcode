@@ -8,20 +8,16 @@
  *     ListNode(int x, ListNode *next) : val(x), next(next) {}
  * };
  */
- ListNode* revl(ListNode* head){
-    if(head==NULL||head->next==NULL){
-        return head;
-    }
-    else{
-    ListNode* nhead=revl(head->next);
-    head->next->next=head;
-    head->next=NULL;
-    return nhead;}
- }
 class Solution {
 public:
-    ListNode* reverseList(ListNode* head) {
-        if(head==NULL) return NULL;
-       return revl(head);
+    ListNode* reverseList(ListNode* head) {ListNode*t=head;
+    ListNode*p=NULL;
+   
+        while(t!=NULL){
+             ListNode*f=t->next;
+           t->next=p;
+           p=t;
+           t=f;
+        }return p;
     }
 };
