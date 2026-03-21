@@ -1,11 +1,14 @@
 class Solution {
 public:
-    vector<bool> kidsWithCandies(vector<int>& candies, int extraCandies) {
-        int m=*max_element(candies.begin(),candies.end());
-        vector<bool>s;
-        for(int i=0;i<candies.size();i++){
-            s.push_back(candies[i]+extraCandies>=m);
+int d=0;
+    vector<bool> kidsWithCandies(vector<int>& c, int s) {
+        vector<bool>r;
+        for(int i=0;i<c.size();i++){
+                     d=max(d,c[i]);
         }
-        return s;
+        for(int i=0;i<c.size();i++){
+            if(c[i]+s>=d)r.push_back(true);
+            else r.push_back(false);
+        }return r;
     }
 };
