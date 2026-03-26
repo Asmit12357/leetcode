@@ -1,7 +1,7 @@
 class Solution {
 public:
     int firstUniqChar(string s) {
-        map<char,int>l;
+        unordered_map<char,int>l;
         for(int i=0;i<s.length();i++){
             l[s[i]]++;
         }
