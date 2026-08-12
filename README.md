@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Asmit12357/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Asmit12357/leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Asmit12357/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Asmit12357/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Asmit12357/leetcode/tree/master/0169-majority-element) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/Asmit12357/leetcode/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Asmit12357/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Asmit12357/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Asmit12357/leetcode/tree/master/0205-isomorphic-strings) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Asmit12357/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Asmit12357/leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/Asmit12357/leetcode/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [3033-modify-the-matrix](https://github.com/Asmit12357/leetcode/tree/master/3033-modify-the-matrix) |
 ## Linked List
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Asmit12357/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Asmit12357/leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Asmit12357/leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -365,4 +369,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0022-generate-parentheses) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
