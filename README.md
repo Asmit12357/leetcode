@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Asmit12357/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Asmit12357/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Asmit12357/leetcode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/Asmit12357/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Asmit12357/leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Asmit12357/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Asmit12357/leetcode/tree/master/0053-maximum-subarray) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Asmit12357/leetcode/tree/master/0042-trapping-rain-water) |
 | [0735-asteroid-collision](https://github.com/Asmit12357/leetcode/tree/master/0735-asteroid-collision) |
 | [1021-remove-outermost-parentheses](https://github.com/Asmit12357/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Asmit12357/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Asmit12357/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Asmit12357/leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Asmit12357/leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Asmit12357/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Asmit12357/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Asmit12357/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Asmit12357/leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Asmit12357/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Asmit12357/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Asmit12357/leetcode/tree/master/0072-edit-distance) |
@@ -373,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Asmit12357/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
