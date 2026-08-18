@@ -1,11 +1,11 @@
 class Solution {
 public:
-    int lengthOfLongestSubstring(string s) {set<char>c;int u=0,mx=0;
+    int lengthOfLongestSubstring(string s) {int l=0,mx=0;
+        set<char>p;
         for(int i=0;i<s.size();i++){
-             while(c.find(s[i])!=c.end()){c.erase(s[u]);u++;}
-            
-            c.insert(s[i]);     
-            mx=max(mx,i-u+1);
+            while(p.find(s[i])!=p.end()){p.erase(s[l]);l++;}
+            p.insert(s[i]);
+            mx=max(mx,i-l+1);
         }return mx;
     }
 };
