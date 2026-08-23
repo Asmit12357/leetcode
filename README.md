@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Asmit12357/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Asmit12357/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Asmit12357/leetcode/tree/master/0152-maximum-product-subarray) |
+| [0338-counting-bits](https://github.com/Asmit12357/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Asmit12357/leetcode/tree/master/0392-is-subsequence) |
 ## Memoization
 |  |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Asmit12357/leetcode/tree/master/0078-subsets) |
+| [0338-counting-bits](https://github.com/Asmit12357/leetcode/tree/master/0338-counting-bits) |
 ## Enumeration
 |  |
 | ------- |
