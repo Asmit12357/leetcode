@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Asmit12357/leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Asmit12357/leetcode/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/Asmit12357/leetcode/tree/master/0155-min-stack) |
 | [0735-asteroid-collision](https://github.com/Asmit12357/leetcode/tree/master/0735-asteroid-collision) |
 | [1021-remove-outermost-parentheses](https://github.com/Asmit12357/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Asmit12357/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Asmit12357/leetcode/tree/master/0155-min-stack) |
 | [0933-number-of-recent-calls](https://github.com/Asmit12357/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
