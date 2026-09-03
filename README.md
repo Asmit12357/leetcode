@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Asmit12357/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Asmit12357/leetcode/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/Asmit12357/leetcode/tree/master/0875-koko-eating-bananas) |
+| [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
 | [1207-unique-number-of-occurrences](https://github.com/Asmit12357/leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Asmit12357/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Asmit12357/leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/Asmit12357/leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Asmit12357/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Asmit12357/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/Asmit12357/leetcode/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
 | [3462-vowels-game-in-a-string](https://github.com/Asmit12357/leetcode/tree/master/3462-vowels-game-in-a-string) |
 ## Counting
 |  |
@@ -262,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Asmit12357/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/Asmit12357/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Asmit12357/leetcode/tree/master/0392-is-subsequence) |
+| [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
 ## Memoization
 |  |
 | ------- |
@@ -425,4 +429,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Asmit12357/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/Asmit12357/leetcode/tree/master/0239-sliding-window-maximum) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
