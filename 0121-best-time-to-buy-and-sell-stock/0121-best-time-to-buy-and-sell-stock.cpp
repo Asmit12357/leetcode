@@ -1,10 +1,10 @@
 class Solution {
 public:
-    int maxProfit(vector<int>& prices){ int fit=prices[0],pro=0;
-        for(int i=0;i<prices.size();i++)
-        {int dif=prices[i]-fit;
-        pro=max(pro,dif);
-        if(prices[i]<fit) fit=prices[i];
-        }return pro;
+    int maxProfit(vector<int>& p) {int n=p[0],x=0;
+        for(int i=1;i<p.size();i++){
+             n=min(n,p[i]);
+             int q=p[i]-n;
+             x=max(x,q);
+        }return x;
     }
 };
