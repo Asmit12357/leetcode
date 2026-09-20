@@ -470,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Asmit12357/leetcode/tree/master/0079-word-search) |
+| [0226-invert-binary-tree](https://github.com/Asmit12357/leetcode/tree/master/0226-invert-binary-tree) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -515,4 +516,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Asmit12357/leetcode/tree/master/0146-lru-cache) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Asmit12357/leetcode/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Asmit12357/leetcode/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Asmit12357/leetcode/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
