@@ -22,8 +22,7 @@ public:int height(TreeNode* root, int& diameter) {
         return 1 + max(l, r);
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        if(root==nullptr)
-        return 0;
+      
         int diameter=0;
 height(root,diameter);
          return diameter;
