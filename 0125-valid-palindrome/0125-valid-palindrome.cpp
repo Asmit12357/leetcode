@@ -1,17 +1,16 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        string asmit="";
-        if (s.empty()) return true;
-        for (char& c : s) {
-            if(isalnum(c))
-             asmit+=tolower(c);
-            
+        if(s.empty())return true;
+        string p="";
+        for(char c:s){
+            if(isalnum(c)){
+                p+=tolower(c);
+            }
         }
-        for (int i = 0; i < asmit.length()/2; i++) {
-            if (asmit[i] != asmit[asmit.length() - i - 1])
-                return false;
-        }
-        return true;
+        int j=p.size()-1;
+        for(int i=0;i<p.size()/2;i++,j--){
+if(p[i]!=p[j])return false;
+        }return true;
     }
 };
