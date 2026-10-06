@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Asmit12357/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0735-asteroid-collision](https://github.com/Asmit12357/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Asmit12357/leetcode/tree/master/0739-daily-temperatures) |
+| [0746-min-cost-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0853-car-fleet](https://github.com/Asmit12357/leetcode/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/Asmit12357/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Asmit12357/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/Asmit12357/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Asmit12357/leetcode/tree/master/0392-is-subsequence) |
+| [0746-min-cost-climbing-stairs](https://github.com/Asmit12357/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Asmit12357/leetcode/tree/master/0877-stone-game) |
 ## Memoization
 |  |
