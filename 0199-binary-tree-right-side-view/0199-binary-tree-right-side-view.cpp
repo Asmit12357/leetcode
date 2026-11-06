@@ -11,16 +11,20 @@
  */
 class Solution {
 public:
-    void rec(TreeNode* root,int lvl,vector<int>&res){
-        if(root==nullptr)return;
-        if(lvl==res.size())res.push_back(root->val);
-        rec(root->right,lvl+1,res);
-        rec(root->left,lvl+1,res);
-    }
     vector<int> rightSideView(TreeNode* root) {
-        vector<int>s;
-       
-        rec(root,0,s);
-        return s;
+        vector<int>res;
+        if(root==NULL)return res;
+        queue<TreeNode*>q;
+        q.push(root);
+        while(!q.empty()){int s=q.size();
+            for(int i=0;i<s;i++){
+                TreeNode* t=q.front();
+                q.pop();
+                if(i==s-1){res.push_back(t->val);}
+                if(t->left)q.push(t->left);
+                if(t->right)q.push(t->right);
+                
+            }
+        }return res;
     }
 };
